@@ -8,7 +8,7 @@ cask "sealdraft" do
   homepage "https://sealdraft.com/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SealDraft.app"
   binary "sealdraft-verify"
