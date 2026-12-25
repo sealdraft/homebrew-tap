@@ -1,6 +1,6 @@
 cask "sealdraft" do
   version "0.1.0"
-  sha256 "685329d01dd4e29186b3a767f5721e909d29111ba1902487cca0a4a111938220"
+  sha256 "52fc608a2dc260261e0bfb9c4d207ef05da90cc3970335cceb0e369b11dff21c"
 
   url "https://sealdraft.com/downloads/SealDraft-#{version}.dmg"
   name "SealDraft"
